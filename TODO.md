@@ -4,6 +4,10 @@ add negative tests:
 
 * [ ] 0 length string
 
+docs:
+
+* [ ] add `use x` in example. 
+
 add missing features:
 
 * [ ] add is_an(word) -> bool
@@ -28,4 +32,6 @@ console.log(a('1892', { numbers: 'colloquial' })); // 'an 1892' -> read "an eigh
 
 * [ ] up docs if needed (any new options)
 
-* [ ] pub as crate
+* [ ] pub as crate -> cargo.io
+
+* [ ] add test harness to test cargo.io
