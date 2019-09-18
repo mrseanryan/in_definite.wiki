@@ -2,15 +2,15 @@
 
 add negative tests:
 
-* [ ] 0 length string
+* [x] 0 length string
 
 docs:
 
-* [ ] add `use x` in example. 
+* [x] add `use x` in example. 
 
 add missing features:
 
-* [ ] add is_an(word) -> bool
+* [x] add is_an(word) -> bool
 
 * [ ] add numbers (read_numbers_literally) 
 
