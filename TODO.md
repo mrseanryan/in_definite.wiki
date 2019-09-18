@@ -14,9 +14,9 @@ add missing features:
 
 * [x] add numbers (read_numbers_literally) 
 
-* [ ] add other
+* [x] add other
 
-* [ ] handle spaces (take first word), hyphenation
+* [x] handle spaces (take first word), hyphenation
 
 * [x] test more cases:
 
@@ -26,6 +26,8 @@ console.log(a('8')); // 'an 8'
 console.log(a('1892')); // 'a 1892' -> read "a one thousand eight hundred ninety-two"
 console.log(a('1892', { numbers: 'colloquial' })); // 'an 1892' -> read "an eighteen ninety-two"
 ```
+
+* [ ] review the original tests at https://github.com/tandrewnichols/indefinite/blob/master/test/indefinite.js
 
 * [ ] add non-USA support ('a herb')
 
