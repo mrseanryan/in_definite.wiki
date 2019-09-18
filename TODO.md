@@ -4,11 +4,11 @@ add negative tests:
 
 * [ ] 0 length string
 
-* [ ] add is_an(word) -> bool
-
 add missing features:
 
-* [ ] add numbers
+* [ ] add is_an(word) -> bool
+
+* [ ] add numbers (read_numbers_literally) 
 
 * [ ] add other
 
