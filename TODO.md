@@ -12,21 +12,22 @@ add missing features:
 
 * [x] add is_an(word) -> bool
 
-* [ ] add numbers (read_numbers_literally) 
+* [x] add numbers (read_numbers_literally) 
 
 * [ ] add other
 
-* [ ] test more cases:
+* [ ] handle spaces (take first word), hyphenation
+
+* [x] test more cases:
 
 ```
-console.log(a('UGLY SWEATER', { caseInsensitive: true })); // 'an UGLY SWEATER'
 console.log(a('2')); // 'a 2'
 console.log(a('8')); // 'an 8'
 console.log(a('1892')); // 'a 1892' -> read "a one thousand eight hundred ninety-two"
 console.log(a('1892', { numbers: 'colloquial' })); // 'an 1892' -> read "an eighteen ninety-two"
 ```
 
-* [ ] add non-USA support
+* [ ] add non-USA support ('a herb')
 
 * [x] add docs (auto with rust?)
 
