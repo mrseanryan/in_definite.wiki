@@ -33,3 +33,9 @@ console.log(a('1892', { numbers: 'colloquial' })); // 'an 1892' -> read "an eigh
 
 * [x] add test harness to test cargo.io
 ______
+* [x] br: handle mixed case. If all upper, assume acronym. Ugly -> An (not an)
+
+* [x] refactor (see TODO in code)
+
+* [x] review the original tests at https://github.com/tandrewnichols/indefinite/blob/master/test/indefinite.js
+______
