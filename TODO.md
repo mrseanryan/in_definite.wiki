@@ -6,10 +6,12 @@
 
 * [x] refactor (see TODO in code)
 
-* [ ] review the original tests at https://github.com/tandrewnichols/indefinite/blob/master/test/indefinite.js
+* [x] review the original tests at https://github.com/tandrewnichols/indefinite/blob/master/test/indefinite.js
 
 * [ ] ?? (br: feature/case-insensitive) add case-insensitive option. But THIS is still an acronym?. Ugly -> An (not an)
 
 * [ ] add non-USA support ('a herb')
+
+* [ ] add option `capitalize-article: true`: so `Ugly` -> `An ugly`, `FIFA` -> `An FIFA`  (overrides the title case behaviour)
 
 * [ ] up docs if needed (any new options)
