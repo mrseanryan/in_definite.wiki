@@ -10,7 +10,7 @@ travis - familiar. used by 'regex' crate: (which also uses appveyor!)
 
 https://travis-ci.org/rust-lang/regex
 
-* [ ] copy nice badges from regex: 
+* [ ] copy nice badges from regex: (all but the 2nd one)
 
 ```
 [![Build status](https://travis-ci.com/rust-lang/regex.svg?branch=master)](https://travis-ci.com/rust-lang/regex)
