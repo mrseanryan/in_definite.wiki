@@ -1,6 +1,6 @@
 # TODO - [Home](Home) - [Done](Done)
 
-* [ ] br: handle mixed case. If all upper, assume acronym. Ugly -> An (not an)
+* [x] br: handle mixed case. If all upper, assume acronym. Ugly -> An (not an)
 
 * [ ] setup build badge - travis ?
 
