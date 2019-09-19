@@ -1,6 +1,12 @@
 # TODO - [Home](Home) - [Done](Done)
 
-* [ ] setup build badge - travis ?
+* [ ] setup build badge
+
+appveyor - used for 'rand' crate:
+
+https://www.appveyor.com/
+
+travis ?
 
 https://docs.travis-ci.com/user/languages/rust/
 
