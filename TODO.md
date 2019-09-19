@@ -4,7 +4,7 @@
 
 * [ ] setup build badge - travis ?
 
-* [ ] refactor (see TODO in code)
+* [x] refactor (see TODO in code)
 
 * [ ] review the original tests at https://github.com/tandrewnichols/indefinite/blob/master/test/indefinite.js
 
