@@ -1,5 +1,11 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
+* [ ] auto the release
+
+https://crates.io/crates/cargo-release/0.11.2
+
+* [ ] add change log 
+
 * [ ] setup build badge
 
 appveyor - used for 'rand' crate:
