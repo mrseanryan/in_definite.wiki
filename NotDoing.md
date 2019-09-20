@@ -1,4 +1,4 @@
-# [Todo](Todo) - [Home](Home) - [Done](Done) - Not Doing 
+# [Home](Home) - [Todo](Todo) - [Done](Done) - Not Doing 
 
 * [ ] ?? (br: feature/case-insensitive) add case-insensitive option. But THIS is still an acronym?. Ugly -> An (not an)
 
