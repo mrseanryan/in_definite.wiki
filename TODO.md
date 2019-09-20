@@ -30,6 +30,8 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 
 * [ ] with benchmark: try simplify text processing code: use regexes more for detecting title case
 
+* [ ] is current matching case behaviour actually covered by test? (check use of lower case) 
+
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
 * [ ] ?? (br: feature/case-insensitive) add case-insensitive option. But THIS is still an acronym?. Ugly -> An (not an)
