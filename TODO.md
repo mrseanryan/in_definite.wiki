@@ -1,4 +1,4 @@
-# TODO - [Home](Home) - [Done](Done)
+# TODO - [Home](Home) - [Done](Done) - [Not Doing](NotDoing) 
 
 * [ ] setup build badge
 
@@ -34,10 +34,6 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
-* [ ] ?? (br: feature/case-insensitive) add case-insensitive option. But THIS is still an acronym?. Ugly -> An (not an)
-
 * [ ] add non-USA support ('a herb'). Check word list spellings. 
-
-- n/a (old) - add option `capitalize-article: true`: so `Ugly` -> `An ugly`, `FIFA` -> `An FIFA`  (overrides the title case behaviour)
 
 * [ ] up docs if needed (any new options)
