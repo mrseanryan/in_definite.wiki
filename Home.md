@@ -1,3 +1,3 @@
 Welcome to the in_definite wiki!
 
-[TODO](TODO)
+# [Todo](Todo) - Home - [Done](Done) - [Not Doing](NotDoing) 
