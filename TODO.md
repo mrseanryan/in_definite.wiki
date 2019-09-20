@@ -1,4 +1,4 @@
-# TODO - [Home](Home) - [Done](Done) - [Not Doing](NotDoing) 
+# Todo - [Home](Home) - [Done](Done) - [Not Doing](NotDoing) 
 
 * [ ] setup build badge
 
