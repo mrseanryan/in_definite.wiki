@@ -38,7 +38,7 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 
 * [ ] add more irregular words. 'eu-' = http://www.thefreedictionary.com/words-that-start-with-eu says there are over 1800 words starting with "eu" alone.
 
-* [ ] is current matching case behaviour actually covered by test? (check use of lower case) 
+* [x] is current matching case behaviour actually covered by test? (check use of lower case) 
 
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
