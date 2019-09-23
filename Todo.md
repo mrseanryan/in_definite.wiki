@@ -2,6 +2,10 @@
 
 * [ ] add test whitespace only - > "" 
 
+* [ ] add --no-confirm to publish.sh
+
+* [ ] PR for cargo-release to exit non 0 if user confirm N
+
 * [x] auto the release
 
 https://crates.io/crates/cargo-release/0.11.2
