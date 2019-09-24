@@ -4,7 +4,7 @@
 
 * [x] add --no-confirm to publish.sh
 
-* [ ] split lib.rs
+* [x] split lib.rs
 
 ref: https://github.com/rust-lang/regex/tree/master/src
 
