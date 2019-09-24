@@ -4,6 +4,10 @@
 
 * [ ] add --no-confirm to publish.sh
 
+* [ ] split lib.rs
+
+ref: https://github.com/rust-lang/regex/tree/master/src
+
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
 * [ ] pub cli with lib - how? 
