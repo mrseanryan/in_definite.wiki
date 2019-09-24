@@ -8,6 +8,8 @@
 
 * [ ] pub cli with lib - how? 
 
+ref: https://rust-lang-nursery.github.io/cli-wg/tutorial/packaging.html
+
 * [x] auto the release
 
 https://crates.io/crates/cargo-release/0.11.2
