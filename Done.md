@@ -1,5 +1,28 @@
 # [Home](Home) - [Todo](Todo) - Done - [Not Doing](NotDoing) 
 
+---
+* [x] add test whitespace only - > "" 
+
+* [x] add --no-confirm to publish.sh
+
+* [x] split lib.rs
+
+ref: https://github.com/rust-lang/regex/tree/master/src
+
+---
+
+* [x] auto the release
+
+https://crates.io/crates/cargo-release/0.11.2
+
+* [x] add change log 
+---
+
+* [x] ~~with benchmark~~ try simplify text processing code: use regexes more for detecting title case
+
+* [x] is current matching case behaviour actually covered by test? (check use of lower case) 
+
+---
 add negative tests:
 
 * [x] 0 length string
