@@ -1,8 +1,8 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
-* [ ] add test whitespace only - > "" 
+* [x] add test whitespace only - > "" 
 
-* [ ] add --no-confirm to publish.sh
+* [x] add --no-confirm to publish.sh
 
 * [ ] split lib.rs
 
@@ -10,7 +10,9 @@ ref: https://github.com/rust-lang/regex/tree/master/src
 
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
-* [ ] pub cli with lib - how? 
+* [ ] pub cli - to github pages? (does not make sense on crates as is not a Rust utility..)
+
+- ideally use Travis or AppVeyor to build to Mac, Windows, Linux
 
 ref: https://rust-lang-nursery.github.io/cli-wg/tutorial/packaging.html
 
@@ -48,9 +50,11 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 
 * [ ] benchmark test (itest?) 
 
-* [ ] with benchmark: try simplify text processing code: use regexes more for detecting title case
+* [x] ~~with benchmark~~ try simplify text processing code: use regexes more for detecting title case
 
 * [ ] add more irregular words. 'eu-' = http://www.thefreedictionary.com/words-that-start-with-eu says there are over 1800 words starting with "eu" alone.
+
+* [ ] ? allow extension text files, to add more irregular words?
 
 * [x] is current matching case behaviour actually covered by test? (check use of lower case) 
 
