@@ -1,5 +1,9 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
+* [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
+
+* [ ] add non-USA support ('a herb'). Check word list spellings. 
+
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
 * [ ] pub cli - to github pages? (does not make sense on crates as is not a Rust utility..)
@@ -9,6 +13,8 @@
 ref: https://rust-lang-nursery.github.io/cli-wg/tutorial/packaging.html
 
 * [ ] setup build badge
+
+* [ ] setup coverage badge
 
 appveyor - used for 'rand' crate:
 
@@ -39,9 +45,5 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 * [ ] add more irregular words. 'eu-' = http://www.thefreedictionary.com/words-that-start-with-eu says there are over 1800 words starting with "eu" alone.
 
 * [ ] ? allow extension text files, to add more irregular words?
-
-* [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
-
-* [ ] add non-USA support ('a herb'). Check word list spellings. 
 
 * [ ] up docs if needed (any new options)
