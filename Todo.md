@@ -1,13 +1,5 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
-* [x] add test whitespace only - > "" 
-
-* [x] add --no-confirm to publish.sh
-
-* [x] split lib.rs
-
-ref: https://github.com/rust-lang/regex/tree/master/src
-
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
 * [ ] pub cli - to github pages? (does not make sense on crates as is not a Rust utility..)
@@ -15,12 +7,6 @@ ref: https://github.com/rust-lang/regex/tree/master/src
 - ideally use Travis or AppVeyor to build to Mac, Windows, Linux
 
 ref: https://rust-lang-nursery.github.io/cli-wg/tutorial/packaging.html
-
-* [x] auto the release
-
-https://crates.io/crates/cargo-release/0.11.2
-
-* [x] add change log 
 
 * [ ] setup build badge
 
@@ -50,13 +36,9 @@ https://doc.rust-lang.org/cargo/guide/continuous-integration.html
 
 * [ ] benchmark test (itest?) 
 
-* [x] ~~with benchmark~~ try simplify text processing code: use regexes more for detecting title case
-
 * [ ] add more irregular words. 'eu-' = http://www.thefreedictionary.com/words-that-start-with-eu says there are over 1800 words starting with "eu" alone.
 
 * [ ] ? allow extension text files, to add more irregular words?
-
-* [x] is current matching case behaviour actually covered by test? (check use of lower case) 
 
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
