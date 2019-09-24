@@ -6,6 +6,8 @@
 
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
+* [ ] pub cli with lib - how? 
+
 * [x] auto the release
 
 https://crates.io/crates/cargo-release/0.11.2
