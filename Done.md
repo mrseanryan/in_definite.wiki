@@ -1,6 +1,15 @@
 # [Home](Home) - [Todo](Todo) - Done - [Not Doing](NotDoing) 
 
 ---
+* [x] combine derive: `#[derive(Copy, Clone)]`
+
+* [x] adjust use of slice arrays
+
+```
+const BROWSERS: &[&str] = &["firefox", "chrome"];
+```
+
+---
 * [x] add test whitespace only - > "" 
 
 * [x] add --no-confirm to publish.sh
