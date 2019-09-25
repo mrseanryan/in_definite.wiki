@@ -3,7 +3,7 @@
 * [ ] adjust use of slice arrays
 
 ```
-const BROWSERS: &'static [&'static str] = &["firefox", "chrome"];
+const BROWSERS: &[&str] = &["firefox", "chrome"];
 ```
 
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
