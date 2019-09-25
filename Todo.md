@@ -1,5 +1,7 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
+* [ ] combine derive: `#[derive(Copy, Clone)]`
+
 * [ ] adjust use of slice arrays
 
 ```
