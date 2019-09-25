@@ -10,7 +10,7 @@ const BROWSERS: &[&str] = &["firefox", "chrome"];
 
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
-* [ ] add non-USA support ('a herb'). Check word list spellings. 
+* [ ] add non-USA support `un_american` ('a herb'). Check word list spellings. 
 
 * [ ] test with String as input (add example) 
 
