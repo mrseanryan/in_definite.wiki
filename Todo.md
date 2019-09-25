@@ -1,13 +1,5 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
-* [ ] combine derive: `#[derive(Copy, Clone)]`
-
-* [ ] adjust use of slice arrays
-
-```
-const BROWSERS: &[&str] = &["firefox", "chrome"];
-```
-
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
 * [ ] add non-USA support `un_american` ('a herb'). Check word list spellings. 
