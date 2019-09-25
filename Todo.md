@@ -4,6 +4,8 @@
 
 * [ ] add non-USA support ('a herb'). Check word list spellings. 
 
+* [ ] test with String as input (add example) 
+
 * [ ] PR for cargo-release to exit non 0 if user confirm N
 
 * [ ] pub cli - to github pages? (does not make sense on crates as is not a Rust utility..)
