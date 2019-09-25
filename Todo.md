@@ -1,5 +1,11 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
+* [ ] adjust use of slice arrays
+
+```
+const BROWSERS: &'static [&'static str] = &["firefox", "chrome"];
+```
+
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
 * [ ] add non-USA support ('a herb'). Check word list spellings. 
