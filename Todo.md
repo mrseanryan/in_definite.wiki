@@ -1,5 +1,12 @@
 # [Home](Home) - Todo - [Done](Done) - [Not Doing](NotDoing) 
 
+* [ ] try include the code in readme, in the doc tests: 
+
+```rust
+#[cfg(test)]
+doc_comment::doctest!("../README.md");
+```
+
 * [ ] add enum option for casing: lower, allCaps, Title, matching. Default to matching (current behaviour) 
 
 * [ ] add non-USA support `un_american` ('a herb'). Check word list spellings. 
